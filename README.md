@@ -2,14 +2,14 @@
 
 # Mikhail Sidorkin
 
-### **Senior Technical Product Owner · Solution Architect · Staff Platform & Backend Engineer**
+### **Senior Product Engineer · Backend & Platform · AI-native development**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sidorkinmv/)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/michael_sdkn)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sidorkin.mikhail.v@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Mischellin-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mischellin)
 
-**📍 Belarus · 🌐 Open to Worldwide Remote (B2B Contractor / HTP IT Company)**
+**📍 Minsk, Belarus · ✈️ Open to relocation to the US (O-1A) · 🌐 Remote**
 
 ---
 
@@ -17,9 +17,9 @@
 
 ## 👨‍💻 Executive Summary
 
-Technical Product Owner & Solution Architect with **6+ years** of building and operating high-load production platforms across ed-tech, fintech, and IoT. 
+Backend and platform engineer with **6+ years** of shipping production systems end to end — from database schema and APIs to the UI and the Kubernetes cluster it runs on — across ed-tech, fintech and IoT.
 
-I bridge the gap between product strategy and deep hands-on systems engineering: I own the product roadmap, design resilient distributed architectures, and ship production code alongside infrastructure. Pioneer of **AI-augmented engineering workflows**, leveraging multi-agent pipelines with automated peer-reviews by models of different families. Founder & CTO at **SDKN Digital**.
+Coding agents are my primary way of shipping: I plan, review and own production, agents do the bulk implementation, and every change gets an automated review from a model of a different family. I built the tooling for it myself (dev-harness, MCP servers, the public [dev-matrix](https://github.com/Mischellin/dev-matrix) benchmark). Founder & CTO at **SDKN Digital**. Officially Senior Project Manager at Smart IT, acting as technical product owner and hands-on platform engineer.
 
 ---
 
@@ -27,12 +27,14 @@ I bridge the gap between product strategy and deep hands-on systems engineering:
 
 * **🔥 Disaster Recovery at National Scale (7.7M users, 5 days):**  
   Led the emergency recovery program of a national educational platform when its cloud data centre burned down (Oct 2026). Rebuilt 25+ services into K2 Cloud with 100% GitOps (Flux), restored a 7.66M SSO database with zero loss, migrated 403 ClickHouse tables (2.17B rows) with 0 mismatches, and coordinated 436 merge requests to get the site back online in **5 days**.
+* **📈 Portal Readied for 130,000 Users in One Week (Nov 2026):**  
+  Capacity model from measurements (the previous estimate was 3.6× too low), load-test environment as code (up to 42 VMs), bottlenecks removed one by one; backend optimisation cut CPU per request from ~36 to 12.6 ms. Result: **18.4k requests/s at 130% of target with 0% errors**, p95 153 ms.
 * **🚀 Extreme High-Load Architecture:**  
   Scaled production infrastructure for **60,000 concurrent live-stream viewers** (≥2,500 RPS, p99 < 250ms). Designed a 14-VM staging environment mirroring production capable of sustaining **5,200 RPS** with zero auth errors across 481k requests.
 * **🔐 Enterprise Identity & SSO (Keycloak):**  
   Architected migration from legacy Django auth to Keycloak SSO (7.66M accounts) with phone-first OTP (SMS, voice, messenger) and Kafka event sync. Eliminated a recurring login error (7–9k daily failures → 0) and repaired ~150k account link anomalies.
 * **🤖 AI-Augmented Engineering & Tooling:**  
-  Created `dev-harness` (developer workstation running coding agents in isolated worktrees with cross-model automated reviews) and `OpsBrain` (safe MCP server for infrastructure management with strict plan/apply verification).
+  Created `dev-harness` (developer workstation running coding agents in isolated worktrees with cross-model automated reviews), `OpsBrain` (safe MCP server for infrastructure management with strict plan/apply verification) and [`dev-matrix`](https://github.com/Mischellin/dev-matrix) (public benchmark of coding agents on real multi-file tasks with hidden tests and cost per accepted task).
 
 ---
 
@@ -118,6 +120,13 @@ I bridge the gap between product strategy and deep hands-on systems engineering:
       <p><code>Architecture</code> · <code>Multi-Agent</code> · <code>ACP</code> · <code>Git Worktrees</code></p>
     </td>
     <td width="50%" valign="top">
+      <h3>📊 <a href="https://github.com/Mischellin/dev-matrix">dev-matrix</a></h3>
+      <p><b>Real-world benchmark & leaderboard of AI coding agents.</b> Multi-file tasks with hidden acceptance tests in isolated worktrees, cross-family review of every solution, tokens and true cost per accepted task. Live dashboard on GitHub Pages.</p>
+      <p><code>Benchmark</code> · <code>Multi-Agent</code> · <code>Cross-Model Review</code> · <code>Cost per Pass</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>💬 <a href="https://github.com/Mischellin/veche">veche</a></h3>
       <p><b>Slack-like Matrix client for teams</b> built with Flutter. Integrates decentralized channel messaging, video meetings via Jitsi, and CalDAV calendaring into a single unified client.</p>
       <p><code>Flutter</code> · <code>Matrix Protocol</code> · <code>Jitsi</code> · <code>CalDAV</code></p>
@@ -144,7 +153,7 @@ I bridge the gap between product strategy and deep hands-on systems engineering:
       <p><b>Flux CD & Kyverno</b><br/>Zero-downtime multi-AZ clusters</p>
     </td>
     <td width="25%" align="center">
-      <h3>1,300+ PRs</h3>
+      <h3>1,900+ PRs</h3>
       <p><b>AI-Augmented Delivery</b><br/>Multi-agent delivery with cross-model peer review</p>
     </td>
   </tr>
@@ -155,8 +164,8 @@ I bridge the gap between product strategy and deep hands-on systems engineering:
 ## 🤝 Let's Connect & Build
 
 I am open to discussions regarding:
-* **Staff / Lead Platform Engineer** and **Cloud Solution Architect** roles.
-* **Senior Technical Product Owner** positions for core/infrastructure teams.
+* **Senior Product / Backend / Platform Engineer** roles, on-site in the US (O-1A) or remote.
+* **AI-native engineering**: coding agents, MCP, cross-model review in production delivery.
 * **Consulting & B2B contracting** for high-load platforms, disaster recovery audits, and AI agentic delivery workflows.
 
 📫 **Reach out directly:**
